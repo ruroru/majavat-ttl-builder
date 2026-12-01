@@ -5,7 +5,7 @@
             :url  "https://www.eclipse.org/legal/epl-2.0/"}
   :dependencies [[org.clojure/clojure "1.12.7"]
                  [org.clojure/tools.logging "1.3.2"]
-                 [org.clojars.jj/majavat "2.5.5"]]
+                 [org.clojars.jj/majavat "2.5.6"]]
 
   :deploy-repositories [["clojars" {:url      "https://repo.clojars.org"
                                     :username :env/clojars_user
